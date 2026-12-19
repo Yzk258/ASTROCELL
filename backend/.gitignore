@@ -1,0 +1,9 @@
+/storage/chronicles/
+/data/
+/target/
+/project/target/
+.env
+.env.*
+!.env.example
+/config/tokenhub.local.json
+/config/.tokenhub-*

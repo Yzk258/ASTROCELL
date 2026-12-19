@@ -1,0 +1,40 @@
+# Local credentials, runtime state and generated illustrations
+.env
+.env.*
+!.env.example
+*.local.json
+*.pk8
+*.pem
+*.key
+*.p12
+*.jks
+*.mv.db
+*.trace.db
+/data/
+/config/.tokenhub-*
+/storage/chronicles/
+/backend/data/
+/backend/storage/chronicles/
+
+# Scala, sbt and Coursier
+target/
+/backend/null/
+.bsp/
+.metals/
+.bloop/
+.scala-build/
+
+# Node, Vite and test outputs
+node_modules/
+dist/
+.vite/
+coverage/
+*.tsbuildinfo
+*.log
+
+# Local editor and OS state
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini
